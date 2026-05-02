@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-01-01T12:00:00Z",
+  "total_threats": 2,
+  "findings": [
+    {
+      "severity": "HIGH",
+      "user": "test-user",
+      "action": "CreateAccessKey",
+      "standard": "NIST 800-53 SI-4",
+      "description": "High-risk IAM activity detected"
+    },
+    {
+      "severity": "MEDIUM",
+      "user": "test-user",
+      "action": "EXCESSIVE_API_ACTIVITY",
+      "count": 143,
+      "standard": "NIST 800-53 AU-6",
+      "description": "User made 143 API calls in 24 hours"
+    }
+  ]
+}
